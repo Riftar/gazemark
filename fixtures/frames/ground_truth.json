@@ -1,0 +1,406 @@
+{
+  "frames": [
+    {
+      "faces": [],
+      "file": "frame_000.png"
+    },
+    {
+      "faces": [
+        {
+          "bbox": [
+            69,
+            166,
+            109,
+            129
+          ],
+          "class": "left",
+          "expected_gaze": [
+            -0.545,
+            0.211
+          ],
+          "eye_y": 220.2,
+          "raw_gaze": [
+            -0.8,
+            0.615
+          ],
+          "sclera_halfwidth": 11.99
+        }
+      ],
+      "file": "frame_001.png"
+    },
+    {
+      "faces": [
+        {
+          "bbox": [
+            422,
+            277,
+            136,
+            184
+          ],
+          "class": "left",
+          "expected_gaze": [
+            -0.505,
+            -0.179
+          ],
+          "eye_y": 354.3,
+          "raw_gaze": [
+            -0.741,
+            -0.422
+          ],
+          "sclera_halfwidth": 14.96
+        },
+        {
+          "bbox": [
+            264,
+            274,
+            113,
+            132
+          ],
+          "class": "center",
+          "expected_gaze": [
+            -0.205,
+            0.03
+          ],
+          "eye_y": 329.4,
+          "raw_gaze": [
+            -0.301,
+            0.09
+          ],
+          "sclera_halfwidth": 12.43
+        }
+      ],
+      "file": "frame_002.png"
+    },
+    {
+      "faces": [
+        {
+          "bbox": [
+            503,
+            186,
+            96,
+            125
+          ],
+          "class": "center",
+          "expected_gaze": [
+            -0.006,
+            0.091
+          ],
+          "eye_y": 238.5,
+          "raw_gaze": [
+            -0.009,
+            0.225
+          ],
+          "sclera_halfwidth": 10.56
+        },
+        {
+          "bbox": [
+            379,
+            134,
+            94,
+            117
+          ],
+          "class": "center",
+          "expected_gaze": [
+            0.102,
+            -0.171
+          ],
+          "eye_y": 183.1,
+          "raw_gaze": [
+            0.15,
+            -0.455
+          ],
+          "sclera_halfwidth": 10.34
+        },
+        {
+          "bbox": [
+            356,
+            268,
+            97,
+            119
+          ],
+          "class": "center",
+          "expected_gaze": [
+            -0.038,
+            -0.219
+          ],
+          "eye_y": 318.0,
+          "raw_gaze": [
+            -0.056,
+            -0.597
+          ],
+          "sclera_halfwidth": 10.67
+        }
+      ],
+      "file": "frame_003.png"
+    },
+    {
+      "faces": [],
+      "file": "frame_004.png"
+    },
+    {
+      "faces": [
+        {
+          "bbox": [
+            200,
+            303,
+            116,
+            140
+          ],
+          "class": "center",
+          "expected_gaze": [
+            -0.106,
+            -0.113
+          ],
+          "eye_y": 361.8,
+          "raw_gaze": [
+            -0.156,
+            -0.317
+          ],
+          "sclera_halfwidth": 12.76
+        }
+      ],
+      "file": "frame_005.png"
+    },
+    {
+      "faces": [
+        {
+          "bbox": [
+            185,
+            164,
+            139,
+            187
+          ],
+          "class": "center",
+          "expected_gaze": [
+            -0.162,
+            -0.144
+          ],
+          "eye_y": 242.5,
+          "raw_gaze": [
+            -0.237,
+            -0.341
+          ],
+          "sclera_halfwidth": 15.29
+        },
+        {
+          "bbox": [
+            412,
+            143,
+            109,
+            127
+          ],
+          "class": "left",
+          "expected_gaze": [
+            -0.492,
+            -0.199
+          ],
+          "eye_y": 196.3,
+          "raw_gaze": [
+            -0.721,
+            -0.6
+          ],
+          "sclera_halfwidth": 11.99
+        }
+      ],
+      "file": "frame_006.png"
+    },
+    {
+      "faces": [
+        {
+          "bbox": [
+            162,
+            262,
+            102,
+            133
+          ],
+          "class": "center",
+          "expected_gaze": [
+            -0.17,
+            0.064
+          ],
+          "eye_y": 317.9,
+          "raw_gaze": [
+            -0.25,
+            0.158
+          ],
+          "sclera_halfwidth": 11.22
+        },
+        {
+          "bbox": [
+            384,
+            214,
+            104,
+            142
+          ],
+          "class": "center",
+          "expected_gaze": [
+            0.006,
+            -0.159
+          ],
+          "eye_y": 273.6,
+          "raw_gaze": [
+            0.009,
+            -0.369
+          ],
+          "sclera_halfwidth": 11.44
+        },
+        {
+          "bbox": [
+            119,
+            104,
+            102,
+            129
+          ],
+          "class": "right",
+          "expected_gaze": [
+            0.552,
+            0.201
+          ],
+          "eye_y": 158.2,
+          "raw_gaze": [
+            0.81,
+            0.522
+          ],
+          "sclera_halfwidth": 11.22
+        }
+      ],
+      "file": "frame_007.png"
+    },
+    {
+      "faces": [],
+      "file": "frame_008.png"
+    },
+    {
+      "faces": [
+        {
+          "bbox": [
+            358,
+            115,
+            100,
+            136
+          ],
+          "class": "left",
+          "expected_gaze": [
+            -0.505,
+            -0.223
+          ],
+          "eye_y": 172.1,
+          "raw_gaze": [
+            -0.74,
+            -0.52
+          ],
+          "sclera_halfwidth": 11.0
+        }
+      ],
+      "file": "frame_009.png"
+    },
+    {
+      "faces": [
+        {
+          "bbox": [
+            452,
+            158,
+            114,
+            156
+          ],
+          "class": "center",
+          "expected_gaze": [
+            -0.108,
+            -0.324
+          ],
+          "eye_y": 223.5,
+          "raw_gaze": [
+            -0.158,
+            -0.75
+          ],
+          "sclera_halfwidth": 12.54
+        },
+        {
+          "bbox": [
+            105,
+            165,
+            97,
+            132
+          ],
+          "class": "center",
+          "expected_gaze": [
+            0.228,
+            0.298
+          ],
+          "eye_y": 220.4,
+          "raw_gaze": [
+            0.334,
+            0.696
+          ],
+          "sclera_halfwidth": 10.67
+        }
+      ],
+      "file": "frame_010.png"
+    },
+    {
+      "faces": [
+        {
+          "bbox": [
+            363,
+            218,
+            144,
+            169
+          ],
+          "class": "right",
+          "expected_gaze": [
+            0.579,
+            -0.209
+          ],
+          "eye_y": 289.0,
+          "raw_gaze": [
+            0.849,
+            -0.621
+          ],
+          "sclera_halfwidth": 15.84
+        },
+        {
+          "bbox": [
+            351,
+            49,
+            115,
+            158
+          ],
+          "class": "left",
+          "expected_gaze": [
+            -0.369,
+            0.099
+          ],
+          "eye_y": 115.4,
+          "raw_gaze": [
+            -0.541,
+            0.229
+          ],
+          "sclera_halfwidth": 12.65
+        },
+        {
+          "bbox": [
+            217,
+            60,
+            97,
+            130
+          ],
+          "class": "center",
+          "expected_gaze": [
+            0.175,
+            0.225
+          ],
+          "eye_y": 114.6,
+          "raw_gaze": [
+            0.257,
+            0.537
+          ],
+          "sclera_halfwidth": 10.67
+        }
+      ],
+      "file": "frame_011.png"
+    }
+  ],
+  "height": 480,
+  "seed": 20261025,
+  "width": 640
+}

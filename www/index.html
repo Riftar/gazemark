@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gazemark - frame attention viewer</title>
+<link rel="icon" href="data:,">
+<style>
+  :root { --bg:#101418; --panel:#1a2026; --line:#2a333c; --text:#dbe4ec;
+          --dim:#7d8b98; --accent:#4fc3f7; --warn:#ffb74d; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font:14px/1.45 ui-monospace,Menlo,Consolas,monospace; }
+  header { padding:10px 16px; border-bottom:1px solid var(--line);
+           display:flex; gap:16px; align-items:baseline; }
+  header h1 { font-size:15px; margin:0; letter-spacing:.08em; }
+  header span { color:var(--dim); font-size:12px; }
+  main { display:grid; grid-template-columns: 1fr 340px; gap:12px;
+         padding:12px 16px; }
+  @media (max-width: 900px) { main { grid-template-columns:1fr; } }
+  .panel { background:var(--panel); border:1px solid var(--line);
+           border-radius:6px; padding:12px; }
+  .panel h2 { font-size:12px; margin:0 0 10px; color:var(--dim);
+              text-transform:uppercase; letter-spacing:.1em; }
+  canvas#view { width:100%; border-radius:4px; background:#000;
+                display:block; }
+  .row { display:flex; gap:8px; align-items:center; margin:8px 0;
+         flex-wrap:wrap; }
+  button, select, input[type=number] { background:#232c34; color:var(--text);
+    border:1px solid var(--line); border-radius:4px; padding:6px 10px;
+    font:inherit; cursor:pointer; }
+  button:disabled { opacity:.4; cursor:default; }
+  input[type=file] { color:var(--dim); max-width:100%; }
+  label.small { color:var(--dim); font-size:12px; }
+  #progress { height:4px; background:#232c34; border-radius:2px;
+              overflow:hidden; margin:8px 0; }
+  #progress div { height:100%; width:0; background:var(--accent); }
+  #framesList { max-height:300px; overflow-y:auto; }
+  .frameRow { display:flex; gap:8px; padding:4px 6px; border-radius:4px;
+              cursor:pointer; align-items:baseline; }
+  .frameRow:hover, .frameRow.sel { background:#232c34; }
+  .frameRow .t { color:var(--dim); min-width:64px; }
+  .badge { padding:1px 6px; border-radius:3px; font-size:11px;
+           background:#2b3a45; }
+  .bars .b { display:flex; align-items:center; gap:8px; margin:4px 0; }
+  .bars .b .name { width:56px; color:var(--dim); }
+  .bars .b .track { flex:1; height:12px; background:#232c34;
+                    border-radius:2px; overflow:hidden; }
+  .bars .b .fill { height:100%; background:var(--accent); }
+  .bars .b .n { width:36px; text-align:right; }
+  #status { color:var(--dim); font-size:12px; min-height:16px; }
+  .hint { color:var(--dim); font-size:12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>GAZEMARK</h1>
+  <span>coarse attention from image frames - local only</span>
+</header>
+<main>
+  <section class="panel">
+    <h2>Preview</h2>
+    <canvas id="view" width="640" height="480"></canvas>
+    <div class="row">
+      <label class="small">frame</label>
+      <button id="prevFrame">&lt;</button>
+      <span id="frameLabel" class="small">-</span>
+      <button id="nextFrame">&gt;</button>
+      <span id="status"></span>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Input</h2>
+    <div class="row">
+      <input type="file" id="videoFile" accept="video/*">
+    </div>
+    <div class="row">
+      <input type="file" id="frameFiles" accept="image/png" multiple>
+      <span class="hint">or PNG frames</span>
+    </div>
+    <div class="row">
+      <label class="small">sample rate</label>
+      <input type="number" id="fps" value="2" min="1" max="10" step="1">
+      <label class="small">frames/sec</label>
+      <button id="stopBtn" disabled>stop</button>
+    </div>
+    <div id="progress"><div></div></div>
+
+    <h2>Attention mix</h2>
+    <div class="bars" id="bars"><div class="hint">no data yet</div></div>
+
+    <h2>Frames</h2>
+    <div id="framesList"><div class="hint">process a video or frames</div></div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

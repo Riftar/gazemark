@@ -1,0 +1,15 @@
+[2026-12-10T18:13:02Z] benchmark start; 2 input(s); out=results\video_benchmark.json
+[2026-12-10T18:13:02Z] input: samples/purpose-fictional-superm.mp4
+[2026-12-10T18:13:02Z]   probing samples\purpose-fictional-superm.mp4
+[2026-12-10T18:13:02Z]   854x480 @ 10.042s -> sample 640x360, expect ~21 frames (cap 400)
+[2026-12-10T18:13:02Z]   decoding (fps=2, scale 640x360)
+[2026-12-10T18:13:06Z]   note: decoded 20 frames vs 21 expected from duration (fps-filter boundary frames differ; interval approximate by design)
+[2026-12-10T18:13:06Z]   done: 20 frames, 20 nonempty, 92 candidates in 0.1s decode
+[2026-12-10T18:13:06Z] input: samples/purpose-fictional-superm (1).mp4
+[2026-12-10T18:13:06Z]   probing samples\purpose-fictional-superm (1).mp4
+[2026-12-10T18:13:06Z]   854x480 @ 10.042s -> sample 640x360, expect ~21 frames (cap 400)
+[2026-12-10T18:13:06Z]   decoding (fps=2, scale 640x360)
+[2026-12-10T18:13:10Z]   note: decoded 20 frames vs 21 expected from duration (fps-filter boundary frames differ; interval approximate by design)
+[2026-12-10T18:13:10Z]   done: 20 frames, 20 nonempty, 241 candidates in 0.1s decode
+[2026-12-10T18:13:11Z] wrote results\video_benchmark.json
+[exit] 0

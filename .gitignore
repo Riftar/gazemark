@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+/models/
+/compare/frames/
+/compare/engine/
+/compare/cli/
+/compare/explore/
+/compare/gazemark/
+/compare/accessory/*.png
+/compare/accessory/candidates.json
+/compare/accessory/engine/
+/compare/accessory/web/*.jpg
+/compare/report/*.png
+/preview*.png
+/preview*.mp4

@@ -1,0 +1,527 @@
+{
+  "schema": "gazemark-video-benchmark/1",
+  "generated_utc": "2026-12-10T18:13:10+00:00",
+  "disclaimer": "Unlabeled execution statistics only. 'candidates' are heuristic skin-tone blob detections from gazemark.detect.analyze, not true face counts; 'classes' are that classifier's outputs, not gaze ground truth or accuracy. Non-zero counts on fictional clips are not correct face or gaze evidence; no labeled evaluation is claimed.",
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "ffmpeg": "ffmpeg version 8.1.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffprobe": "ffprobe version 8.1.2-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers",
+    "engine": "gazemark.detect.analyze (unmodified)",
+    "detect_sha256": "ce31fcf1935e25e3c02e2482141bffda3322388ff7004734619016591a2c36e3",
+    "detect_path": "gazemark/detect.py",
+    "runner_sha256": "69526d7bbdfb7389101dbdcb39ad85e8ee2b2094bdbf4b7934864c6307bd7771"
+  },
+  "runner_config": {
+    "fps": 2.0,
+    "max_width": 640,
+    "max_frames": 400,
+    "pix_fmt": "rgb24",
+    "scale": "bilinear, aspect preserved, never upscale; dimensions = round(dim * min(1, 640/w))",
+    "sampling": "time slots 0, 0.5, ... while t <= duration, capped at 400 (UI parity). ffmpeg's fps filter picks the nearest decoded frame per slot: decoded sample interval approximate, frame content differs from browser seek + canvas drawImage; not seek-exact parity",
+    "recorded_per_frame": "timestamp, candidate count, class counts only; no boxes, landmarks, gaze vectors or imagery"
+  },
+  "summary": {
+    "total_frames": 40,
+    "nonempty_frames": 40,
+    "candidates_total": 333,
+    "direction_counts": {
+      "center": 4,
+      "down": 28,
+      "left": 111,
+      "right": 178,
+      "up": 12
+    },
+    "inputs": 2,
+    "wall_seconds": 8.688
+  },
+  "inputs": [
+    {
+      "source": "samples\\purpose-fictional-superm.mp4",
+      "filename": "purpose-fictional-superm.mp4",
+      "sha256": "159d07bf86777e57fface8556272f3d9d083b79e4a036d62d48b5fe289b2445d",
+      "size_bytes": 2376658,
+      "duration_s": 10.041667,
+      "width": 854,
+      "height": 480,
+      "sampled_width": 640,
+      "sampled_height": 360,
+      "expected_frames": 21,
+      "frames": [
+        {
+          "t": 0.0,
+          "candidates": 4,
+          "classes": {
+            "down": 1,
+            "left": 1,
+            "right": 2
+          }
+        },
+        {
+          "t": 0.5,
+          "candidates": 3,
+          "classes": {
+            "right": 3
+          }
+        },
+        {
+          "t": 1.0,
+          "candidates": 3,
+          "classes": {
+            "right": 3
+          }
+        },
+        {
+          "t": 1.5,
+          "candidates": 4,
+          "classes": {
+            "left": 1,
+            "right": 3
+          }
+        },
+        {
+          "t": 2.0,
+          "candidates": 4,
+          "classes": {
+            "left": 1,
+            "right": 3
+          }
+        },
+        {
+          "t": 2.5,
+          "candidates": 6,
+          "classes": {
+            "left": 2,
+            "right": 3,
+            "up": 1
+          }
+        },
+        {
+          "t": 3.0,
+          "candidates": 4,
+          "classes": {
+            "right": 3,
+            "up": 1
+          }
+        },
+        {
+          "t": 3.5,
+          "candidates": 7,
+          "classes": {
+            "left": 2,
+            "right": 3,
+            "up": 2
+          }
+        },
+        {
+          "t": 4.0,
+          "candidates": 6,
+          "classes": {
+            "left": 3,
+            "right": 3
+          }
+        },
+        {
+          "t": 4.5,
+          "candidates": 3,
+          "classes": {
+            "right": 2,
+            "up": 1
+          }
+        },
+        {
+          "t": 5.0,
+          "candidates": 4,
+          "classes": {
+            "right": 3,
+            "up": 1
+          }
+        },
+        {
+          "t": 5.5,
+          "candidates": 2,
+          "classes": {
+            "right": 2
+          }
+        },
+        {
+          "t": 6.0,
+          "candidates": 3,
+          "classes": {
+            "right": 3
+          }
+        },
+        {
+          "t": 6.5,
+          "candidates": 6,
+          "classes": {
+            "left": 1,
+            "right": 5
+          }
+        },
+        {
+          "t": 7.0,
+          "candidates": 6,
+          "classes": {
+            "left": 2,
+            "right": 3,
+            "up": 1
+          }
+        },
+        {
+          "t": 7.5,
+          "candidates": 5,
+          "classes": {
+            "left": 2,
+            "right": 3
+          }
+        },
+        {
+          "t": 8.0,
+          "candidates": 7,
+          "classes": {
+            "left": 2,
+            "right": 4,
+            "up": 1
+          }
+        },
+        {
+          "t": 8.5,
+          "candidates": 4,
+          "classes": {
+            "left": 1,
+            "right": 3
+          }
+        },
+        {
+          "t": 9.0,
+          "candidates": 6,
+          "classes": {
+            "left": 2,
+            "right": 4
+          }
+        },
+        {
+          "t": 9.5,
+          "candidates": 5,
+          "classes": {
+            "left": 1,
+            "right": 4
+          }
+        }
+      ],
+      "aggregates": {
+        "total_frames": 20,
+        "nonempty_frames": 20,
+        "candidates_total": 92,
+        "direction_counts": {
+          "down": 1,
+          "left": 21,
+          "right": 62,
+          "up": 8
+        }
+      },
+      "timing_analyze_s": {
+        "min": 0.150742,
+        "median": 0.155607,
+        "max": 0.169355,
+        "total": 3.159151
+      },
+      "decode_seconds": 0.126,
+      "commands": {
+        "ffprobe": {
+          "argv": [
+            "C:\\Users\\Riftar\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1.2-full_build\\bin\\ffprobe.EXE",
+            "-v",
+            "error",
+            "-print_format",
+            "json",
+            "-show_entries",
+            "stream=codec_type,width,height,duration:format=duration,size",
+            "samples\\purpose-fictional-superm.mp4"
+          ],
+          "exit": 0
+        },
+        "ffmpeg": {
+          "argv": [
+            "C:\\Users\\Riftar\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1.2-full_build\\bin\\ffmpeg.EXE",
+            "-nostdin",
+            "-v",
+            "error",
+            "-i",
+            "samples\\purpose-fictional-superm.mp4",
+            "-an",
+            "-sn",
+            "-dn",
+            "-vf",
+            "fps=2,scale=640:360:flags=bilinear",
+            "-pix_fmt",
+            "rgb24",
+            "-frames:v",
+            "400",
+            "-f",
+            "rawvideo",
+            "pipe:1"
+          ],
+          "exit": 0
+        }
+      }
+    },
+    {
+      "source": "samples\\purpose-fictional-superm (1).mp4",
+      "filename": "purpose-fictional-superm (1).mp4",
+      "sha256": "0f3bc0882a7f70bdff423bbe29b208f3c6eb5e126eb631db51b0833be1c5e4c4",
+      "size_bytes": 2743253,
+      "duration_s": 10.041667,
+      "width": 854,
+      "height": 480,
+      "sampled_width": 640,
+      "sampled_height": 360,
+      "expected_frames": 21,
+      "frames": [
+        {
+          "t": 0.0,
+          "candidates": 14,
+          "classes": {
+            "down": 1,
+            "left": 4,
+            "right": 8,
+            "up": 1
+          }
+        },
+        {
+          "t": 0.5,
+          "candidates": 12,
+          "classes": {
+            "left": 6,
+            "right": 5,
+            "up": 1
+          }
+        },
+        {
+          "t": 1.0,
+          "candidates": 15,
+          "classes": {
+            "left": 7,
+            "right": 8
+          }
+        },
+        {
+          "t": 1.5,
+          "candidates": 12,
+          "classes": {
+            "down": 1,
+            "left": 5,
+            "right": 6
+          }
+        },
+        {
+          "t": 2.0,
+          "candidates": 15,
+          "classes": {
+            "center": 1,
+            "down": 1,
+            "left": 6,
+            "right": 7
+          }
+        },
+        {
+          "t": 2.5,
+          "candidates": 13,
+          "classes": {
+            "down": 2,
+            "left": 5,
+            "right": 6
+          }
+        },
+        {
+          "t": 3.0,
+          "candidates": 11,
+          "classes": {
+            "down": 2,
+            "left": 4,
+            "right": 5
+          }
+        },
+        {
+          "t": 3.5,
+          "candidates": 13,
+          "classes": {
+            "down": 2,
+            "left": 7,
+            "right": 4
+          }
+        },
+        {
+          "t": 4.0,
+          "candidates": 12,
+          "classes": {
+            "left": 8,
+            "right": 4
+          }
+        },
+        {
+          "t": 4.5,
+          "candidates": 11,
+          "classes": {
+            "down": 1,
+            "left": 3,
+            "right": 7
+          }
+        },
+        {
+          "t": 5.0,
+          "candidates": 9,
+          "classes": {
+            "down": 1,
+            "left": 2,
+            "right": 6
+          }
+        },
+        {
+          "t": 5.5,
+          "candidates": 13,
+          "classes": {
+            "down": 3,
+            "left": 6,
+            "right": 4
+          }
+        },
+        {
+          "t": 6.0,
+          "candidates": 10,
+          "classes": {
+            "down": 1,
+            "left": 5,
+            "right": 4
+          }
+        },
+        {
+          "t": 6.5,
+          "candidates": 10,
+          "classes": {
+            "center": 1,
+            "down": 2,
+            "left": 5,
+            "right": 2
+          }
+        },
+        {
+          "t": 7.0,
+          "candidates": 9,
+          "classes": {
+            "center": 1,
+            "down": 2,
+            "left": 2,
+            "right": 4
+          }
+        },
+        {
+          "t": 7.5,
+          "candidates": 11,
+          "classes": {
+            "center": 1,
+            "down": 1,
+            "left": 3,
+            "right": 6
+          }
+        },
+        {
+          "t": 8.0,
+          "candidates": 12,
+          "classes": {
+            "down": 2,
+            "left": 3,
+            "right": 7
+          }
+        },
+        {
+          "t": 8.5,
+          "candidates": 13,
+          "classes": {
+            "down": 2,
+            "left": 2,
+            "right": 8,
+            "up": 1
+          }
+        },
+        {
+          "t": 9.0,
+          "candidates": 12,
+          "classes": {
+            "down": 2,
+            "left": 3,
+            "right": 7
+          }
+        },
+        {
+          "t": 9.5,
+          "candidates": 14,
+          "classes": {
+            "down": 1,
+            "left": 4,
+            "right": 8,
+            "up": 1
+          }
+        }
+      ],
+      "aggregates": {
+        "total_frames": 20,
+        "nonempty_frames": 20,
+        "candidates_total": 241,
+        "direction_counts": {
+          "center": 4,
+          "down": 27,
+          "left": 90,
+          "right": 116,
+          "up": 4
+        }
+      },
+      "timing_analyze_s": {
+        "min": 0.136702,
+        "median": 0.141681,
+        "max": 0.16447,
+        "total": 2.871032
+      },
+      "decode_seconds": 0.124,
+      "commands": {
+        "ffprobe": {
+          "argv": [
+            "C:\\Users\\Riftar\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1.2-full_build\\bin\\ffprobe.EXE",
+            "-v",
+            "error",
+            "-print_format",
+            "json",
+            "-show_entries",
+            "stream=codec_type,width,height,duration:format=duration,size",
+            "samples\\purpose-fictional-superm (1).mp4"
+          ],
+          "exit": 0
+        },
+        "ffmpeg": {
+          "argv": [
+            "C:\\Users\\Riftar\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1.2-full_build\\bin\\ffmpeg.EXE",
+            "-nostdin",
+            "-v",
+            "error",
+            "-i",
+            "samples\\purpose-fictional-superm (1).mp4",
+            "-an",
+            "-sn",
+            "-dn",
+            "-vf",
+            "fps=2,scale=640:360:flags=bilinear",
+            "-pix_fmt",
+            "rgb24",
+            "-frames:v",
+            "400",
+            "-f",
+            "rawvideo",
+            "pipe:1"
+          ],
+          "exit": 0
+        }
+      }
+    }
+  ]
+}
